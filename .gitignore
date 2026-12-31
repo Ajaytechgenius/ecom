@@ -1,0 +1,14 @@
+# Flagged by filename (review before untracking already-committed copies)
+admin.html
+
+# Environment & dependencies
+.env
+.env*.local
+node_modules/
+
+# Logs, IDE & OS
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
